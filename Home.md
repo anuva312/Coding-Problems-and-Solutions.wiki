@@ -1,6 +1,6 @@
 # Some Common Coding Problems and their solutions
 Here are some interesting coding problems I came across and their solutions.
-Feel free to suggestions on how to improve my code and alternate solutions if you have any!
+Feel free to give suggestions on how to improve my code and alternate solutions too, if you have any!
 ## Contents
 1. Graphs
 2. Important Algorithms
