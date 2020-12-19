@@ -12,7 +12,7 @@ and 𝑣 of the graph.
 ## Constraints
 **Size**: 2 ≤ 𝑛 ≤ 10<sup>3</sup>; 1 ≤ 𝑚 ≤ 10<sup>3</sup>; 1 ≤ 𝑢, 𝑣 ≤ 𝑛; 𝑢 ̸= 𝑣.  
 **Time Limit**: 5ms (for Python)  
-**Memory Limit** 512 MB
+**Memory Limit**: 512 MB
 
 ## Output Format
 Output 1 if there is a path between 𝑢 and 𝑣 and 0 otherwise.
