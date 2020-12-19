@@ -10,8 +10,8 @@ An undirected graph with 𝑛 vertices and 𝑚 edges. The next line contains tw
 and 𝑣 of the graph.
 
 ## Constraints
-**Size** 2 ≤ 𝑛 ≤ 10<sup>3</sup>; 1 ≤ 𝑚 ≤ 10<sup>3</sup>; 1 ≤ 𝑢, 𝑣 ≤ 𝑛; 𝑢 ̸= 𝑣.
-**Time Limit** Python: 5ms
+**Size**: 2 ≤ 𝑛 ≤ 10<sup>3</sup>; 1 ≤ 𝑚 ≤ 10<sup>3</sup>; 1 ≤ 𝑢, 𝑣 ≤ 𝑛; 𝑢 ̸= 𝑣.  
+**Time Limit**: 5ms (for Python)  
 **Memory Limit** 512 MB
 
 ## Output Format
