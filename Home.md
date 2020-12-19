@@ -4,7 +4,6 @@ Feel free to give suggestions on how to improve my code and alternate solutions 
 ## Contents
 1. Graphs
 
-***
 ## Graphs
 1. Exit from Maze
 2. Connected Components
