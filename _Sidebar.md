@@ -1,4 +1,4 @@
 # Contents
 * Graphs
-    * [Exit From Mazes](https://github.com/anuva312/Coding-Problems-and-Solutions/wiki/Exit-From-Maze)
-    * [Connected Components]()
+    * [Exit From Maze](https://github.com/anuva312/Coding-Problems-and-Solutions/wiki/Exit-From-Maze)
+    * [Connected Components](https://github.com/anuva312/Coding-Problems-and-Solutions/wiki/Connected-Components)
