@@ -7,9 +7,9 @@ First line is space separated values n and m where 𝑛 is the number of vertice
 and 𝑣 of the m edges respectively.
 
 ## Constraints
-**Size** 1 ≤ 𝑛 ≤ 10<sup>3</sup>; 0 ≤ 𝑚 ≤ 10<sup>3</sup>;  
-**Time Limit** Python: 5ms  
-**Memory Limit** 512 MB
+**Size**: 1 ≤ 𝑛 ≤ 10<sup>3</sup>; 0 ≤ 𝑚 ≤ 10<sup>3</sup>;  
+**Time Limit**: 5ms (for Python  )
+**Memory Limit**: 512 MB
 
 ## Output Format
 Output the number of connected components.
